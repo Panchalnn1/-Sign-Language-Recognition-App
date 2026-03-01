@@ -1,0 +1,11 @@
+# Model & dataset files
+*.npy
+*.onnx
+*.h5
+
+# Virtual environment
+sign-env/
+venv/
+
+# Python cache
+__pycache__/
